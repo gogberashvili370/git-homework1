@@ -1,0 +1,6 @@
+Hello! My name is Gaga.
+I am learning programming.
+I want to become a web developer.
+I am learning HTML, CSS and JavaScript.
+I am working on my Git and GitHub homework.
+This is my second commit.
