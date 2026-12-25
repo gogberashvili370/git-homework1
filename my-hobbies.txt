@@ -1,0 +1,7 @@
+My hobbies:
+1. Listening to music.
+2. Watching movies.
+4. Learning programming.
+5. Exploring new skills.
+I successfully uploaded my first project to GitHub.
+I am learning Git and GitHub.
